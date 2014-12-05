@@ -1,0 +1,1 @@
+Currently the rules for [Tag Names](Tag Names) are also applied to tag values. In the future I hope to allow spaces within values.
