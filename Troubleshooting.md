@@ -1,5 +1,3 @@
-[TOC]
-
 Accessing the virtual filesystem results in 'invalid ELF header' errors
 -----------------------------------------------------------------------
 
