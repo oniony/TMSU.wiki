@@ -41,7 +41,7 @@ For example, pull out your audio books:
 
 The 'and' operator is implied if you omit it:
 
-    $ tsmu files mp3 not music
+    $ tmsu files mp3 not music
 
 Compatibility
 =============
