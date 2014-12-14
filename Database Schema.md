@@ -41,7 +41,7 @@ Note: this is in the process of being replaced.
 Auto-application of a tag when another is applied.
 
 Name          |Type   |Primary Key|Comment
---------------|-------|-----------+-------
+--------------|-------|-----------|-------
 tag_id        |integer|✓          |
 implied_tag_id|integer|✓          |
 
