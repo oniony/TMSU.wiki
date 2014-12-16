@@ -52,4 +52,4 @@ Technical Details
 Development
 ===========
 
-TMSU is in active development. To see what is being worked on and how tasks have been prioritised see the [TODO](TODO list).
+TMSU is in active development. To see what is being worked on and how tasks have been prioritised see the [TODO list](TODO).
