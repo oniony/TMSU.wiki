@@ -1,14 +1,14 @@
 In Progress
 -----------
 
-This is the task that I am currently working on.
+*This is the task that I am currently working on.*
 
 * Issue #6: read actions for tag/untag commands (maybe others) from standard input.
 
 High
 ----
 
-This is the stuff I hope to work on next. Tasks will get swapped around with In Progress depending upon how much time I have and what mood I'm in.
+*This is the stuff I hope to work on next.*
 
 * Split out API so TMSU can be embedded in other programs.
     - This could be the storage layer or maybe a layer above.
@@ -25,7 +25,7 @@ This is the stuff I hope to work on next. Tasks will get swapped around with In 
 Medium
 ------
 
-These tasks I hope to work on soon.
+*These tasks I hope to work on soon.*
 
 * Use Markdown instead of homegrown markup
 * Sort values (at least) numerically.
@@ -56,7 +56,7 @@ These tasks I hope to work on soon.
 Low
 ---
 
-These tasks I hope to do one day but are not currently a priority.
+*These tasks I hope to do one day but are not currently a priority.*
 
 * Support for whitespace in tag names/values
     - Investigate supporting spaces in tag values.
