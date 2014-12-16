@@ -1,13 +1,16 @@
 In Progress
 -----------
 
+* Issue #6: read actions for tag/untag commands (maybe others) from standard input.
+
 High
 ----
 
-* Read actions for tag/untag commands (maybe others) from standard input. [Issue #77]
 * Split out API so TMSU can be embedded in other programs.
     - This could be the storage layer or maybe a layer above.
     - A lot of logic from the cli layer needs to be moved down to API.
+* Issue #8: search for .tmsu directory in and above working directory for database
+* Issue #7: parser stack overflow: detect and report
 * Windows support
     - Evaluate Dokan for Windows support.
     - Ensure 'repair' file move detection works (as it uses / for root).
@@ -20,6 +23,7 @@ Medium
 
 * Use Markdown instead of homegrown markup
 * Sort values (at least) numerically.
+* Issue #5: meta-tags (make the values the tags)
 * Go Lint
     - On GitHub
 * Code generation
