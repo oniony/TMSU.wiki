@@ -30,8 +30,12 @@ See also:
 
 * [Frequently Asked Questions](FAQ)
 * [Troubleshooting](Troubleshooting)
-* The development [TODO list](TODO)
 * [Tricks and Tips](Tricks and Tips)
+
+Development
+-----------
+
+TMSU is in active development. To see what is being worked on and how tasks have been prioritised see the [TODO] list.
 
 Concepts
 --------
