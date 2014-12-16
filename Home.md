@@ -32,11 +32,6 @@ See also:
 * [Troubleshooting](Troubleshooting)
 * [Tricks and Tips](Tricks and Tips)
 
-Development
------------
-
-TMSU is in active development. To see what is being worked on and how tasks have been prioritised see the [TODO] list.
-
 Concepts
 --------
 
@@ -47,9 +42,14 @@ Concepts
 * [Fingerprint Algorithms](Fingerprint Algorithms): changing the fingerprint algorithm.
 * [Settings](Settings): configuring TMSU's behaviour.
 
-Details
--------
+Technical Details
+-----------------
 
 * [Database Schema](Database Schema): the TMSU Sqlite3 database schema.
 * [Tag Names](Tag Names): supported and illegal names.
 * [Tag Values](Tag Values): supported and illegal values.
+
+Development
+===========
+
+TMSU is in active development. To see what is being worked on and how tasks have been prioritised see the [TODO] list.
