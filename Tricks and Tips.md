@@ -12,7 +12,7 @@ To move a file on disk and ensure it gets update in the TMSU database you can cr
 
     mv $1 $2 && tmsu repair --manual $1 $2
 
-(The reason this currently does not exist a command in TMSU is that TMSU currently does not modify your files on disk. If you think 'mv' should be a TMSU command then please a comment on issue #11.
+(The reason this currently does not exist a command in TMSU is that TMSU currently does not modify your files on disk. If you think 'mv' should be a TMSU command then please a comment on [issue #11](https://github.com/oniony/TMSU/issues/11).
  
 Repair moved files
 ---
