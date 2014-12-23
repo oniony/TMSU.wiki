@@ -3,7 +3,7 @@ In Progress
 
 *This is the task that I am currently working on.*
 
-* Issue #7: parser stack overflow: detect and report
+* Issue #8: search for .tmsu directory in and above working directory for database
 
 High
 ----
@@ -13,7 +13,6 @@ High
 * Split out API so TMSU can be embedded in other programs.
     - This could be the storage layer or maybe a layer above.
     - A lot of logic from the cli layer needs to be moved down to API.
-* Issue #8: search for .tmsu directory in and above working directory for database
 * Windows support
     - Evaluate Dokan for Windows support.
     - Ensure 'repair' file move detection works (as it uses / for root).
