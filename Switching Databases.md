@@ -1,6 +1,3 @@
-Database Search Order
-=====================
-
 There are several ways to specify the database for TMSU to use. If multiple methods are used, they are used in this order of preference:
 
 1. Command-line option (`--database`)
