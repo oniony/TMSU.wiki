@@ -3,8 +3,6 @@ In Progress
 
 *This is the task that I am currently working on.*
 
-* Issue #8: search for .tmsu directory in and above working directory for database
-
 High
 ----
 
