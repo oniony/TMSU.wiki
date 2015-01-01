@@ -27,6 +27,8 @@ This allows you to have a TMSU database for a particular set of files. To set up
 
     $ mkdir .tmsu && touch .tmsu/db
 
+(I'm toying with the idea of adding an `init` subcommand to create a local database file but it is not implemented yet.)
+
 Environment Variable
 ====================
 
