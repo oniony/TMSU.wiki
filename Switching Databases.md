@@ -1,9 +1,41 @@
-There are several ways to specify the database for TMSU to use. If multiple methods are used, they are used in this order of preference:
+There are several ways to specify the database for TMSU to use:
 
-1. Command-line option (`--database`)
-2. Environment variable (`TMSU_DB`)
-3. Local database file (`./.tmsu/db`, `../.tmsu/db`, &c.)
-4. Default database file (`~/.tmsu/default.db`)
+1. Default database file (`~/.tmsu/default.db`)
+2. Local database file (`./.tmsu/db`, `../.tmsu/db`, &c.)
+3. Environment variable (`TMSU_DB`)
+4. Command-line option (`--database`)
+
+The default database is perfectly usable for many users, and will be created automatically when TMSU is first used. Users with multiple distinct sets of files may prefer to create local databases for each set.
+
+Default Database
+================
+
+By default TMSU uses a database at `~/.tmsu/default.db`. If this database does not exist then it will be created automatically. The default database is only used if none of the other methods are used.
+
+Local Database
+==============
+
+TMSU will look for a database named `.tmsu/db` under the current working directory or any parent directory of the current working directory. For example, if the current working directory is `/home/on/the/range` then TMSU will look for a database file at the following paths, using the first it finds:
+
+    /home/on/the/range/.tmsu/db
+    /home/on/the/.tmsu/db
+    /home/on/.tmsu/db
+    /home/.tmsu/db
+    /.tmsu/db
+
+This allows you to have a TMSU database for a particular set of files. To set up such a database, simple create the directory and an empty database file:
+
+    $ mkdir .tmsu && touch .tmsu/db
+
+Environment Variable
+====================
+
+TMSU will look for an environment variable called `TMSU_DB`. This will override use of the default and local databases.
+
+    $ export TMSU_DB=~/mydb
+    $ tmsu tags --all
+    fish
+    chips
 
 Command-Line Option
 ===================
@@ -14,7 +46,7 @@ The database to use can be specified as a command-line option:
     fish
     chips
 
-If this database does not exist when TMSU is run then it will be created automatically.
+Use of the command-line option has the highest precedence and overrides all of the other options. If this database file does not exist when TMSU is run then it will be created automatically.
 
 To save specifying it each time, you can alias `tmsu`:
 
@@ -22,26 +54,3 @@ To save specifying it each time, you can alias `tmsu`:
     $ tmsu tags --all
     fish
     chips
-
-Environment Variable
-====================
-
-If `--database` is not present on the command-line, TMSU will look for an environment variable
-called `TMSU_DB`:
-
-    $ export TMSU_DB=~/mydb
-    $ tmsu tags --all
-    fish
-    chips
-
-Local Database
-==============
-
-If `--database` is not specified and `TMSU_DB` does not exist then TMSU will next look for a database named `.tmsu/db` under the current working directory or any parent directory of the current working directory.
-
-This allows you to have a TMSU database for a particular branch of the filesystem and have it used automatically when you are working in that part of the filesystem, e.g. from a shell.
-
-Default Database
-================
-
-If none of the above methods are used, then TMSU uses a default database at `~/.tmsu/default.db`. If this database does not exist when TMSU is first run then it will be created automatically.
