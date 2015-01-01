@@ -5,7 +5,7 @@ There are several ways to specify the database for TMSU to use:
 3. Environment variable (`TMSU_DB`)
 4. Command-line option (`--database`)
 
-The default database is perfectly usable for many users, and will be created automatically when TMSU is first used. Users with multiple distinct sets of files may prefer to create local databases for each set.
+The default database is perfectly usable for many users. Users with multiple distinct sets of files may prefer to create local databases for each set.
 
 Default Database
 ================
@@ -38,6 +38,8 @@ TMSU will look for an environment variable called `TMSU_DB`. This will override 
     $ tmsu tags --all
     fish
     chips
+
+If the file does not exist then it will be created automatically.
 
 Command-Line Option
 ===================
