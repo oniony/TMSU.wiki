@@ -2,7 +2,7 @@ There are several ways to specify the database for TMSU to use. If multiple meth
 
 1. Command-line option (`--database`)
 2. Environment variable (`TMSU_DB`)
-3. Local database file (`.tmsu/db`)
+3. Local database file (`./.tmsu/db`, `../.tmsu/db`, &c.)
 4. Default database file (`~/.tmsu/default.db`)
 
 Command-Line Option
