@@ -3,6 +3,8 @@ In Progress
 
 *This is the task that I am currently working on.*
 
+* Root paths relative to .tmsu directory (issue #15)
+
 High
 ----
 
