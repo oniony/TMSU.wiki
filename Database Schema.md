@@ -63,3 +63,17 @@ Name |Type|Primary Key|
 -----|----|-----------|
 name |text|✓          |
 value|text|           |
+
+Version
+-------
+
+This records the TMSU schema version.
+
+When TMSU starts it check the version stored in this table to see if the schema is up-to-date.
+
+Name |Type|Primary Key|
+-----|----|-----------|
+name |text|✓          |
+value|text|           |
+
+Since 0.5.0
