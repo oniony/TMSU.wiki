@@ -45,7 +45,7 @@ Name          |Type   |Primary Key|Comment
 tag_id        |integer|✓          |
 implied_tag_id|integer|✓          |
 
-^(Since v0.2.0)
+*Since v0.2.0*
 
 Query
 -----
@@ -55,6 +55,8 @@ Queries created within the VFS.
 Name|Type|Primary Key|Comment
 ----|----|-----------|-------
 text|text|✓          |the query text (e.g. 'apple and pear')
+
+*Since v0.3.0*
 
 Setting
 -------
@@ -66,7 +68,7 @@ Name |Type|Primary Key|
 name |text|✓          |
 value|text|           |
 
-^(Since v0.4.0)
+*Since v0.4.0*
 
 Version
 -------
@@ -81,4 +83,4 @@ major   |text  |✓          |
 minor   |text  |✓          |
 revision|number|✓          |
 
-^(Since v0.5.0)
+*Since v0.5.0*
