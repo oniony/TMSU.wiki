@@ -92,10 +92,7 @@ The default database is in `~/.tmsu/default.db`.
 Can I override the default database?
 ------------------------------------
 
-Yes. There is a global option `--database` which you can use or else export the `TMSU_DB` environment variable with a path to the file you'd like to use, e.g.:
-
-    $ tmsu --database=/some/where/over-the-rainbow.db files --all
-    $ export TMSU_DB=/some/where/over-the-rainbow.db && tmsu files --all
+Yes. See [Swiching Databases].
 
 What format is the database?
 ----------------------------
