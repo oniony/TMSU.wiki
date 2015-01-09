@@ -45,6 +45,8 @@ Name          |Type   |Primary Key|Comment
 tag_id        |integer|✓          |
 implied_tag_id|integer|✓          |
 
+^(Since v0.2.0)
+
 Query
 -----
 
@@ -59,12 +61,12 @@ Setting
 
 Configures TMSU's behaviour.
 
-Since 0.4.3
-
 Name |Type|Primary Key|
 -----|----|-----------|
 name |text|✓          |
 value|text|           |
+
+^(Since v0.4.0)
 
 Version
 -------
@@ -79,4 +81,4 @@ major   |text  |✓          |
 minor   |text  |✓          |
 revision|number|✓          |
 
-Since 0.5.0
+^(Since v0.5.0)
