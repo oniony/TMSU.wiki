@@ -51,17 +51,9 @@ At this time TMSU does not provide any facility for editing the settings so it i
     sqlite> INSERT OR REPLACE INTO setting (name, value) VALUES ('fingerprintAlgorithm', 'MD5');
     sqlite> .q
 
-Note that changing the fingerprint algorithm will mean any fingerprints already in the database will then be invalid. Currently fixing this is a little more complicated than it needs to be: this will be subsequently addressed with an option on the 'repair' command. To update the fingerprints to the new algorithm:
+To have TMSU recalculate the fingerprints in the database with the new algorithm issue the following repair command:
 
-    $ sqlite3 ~/.tmsu/default.db
-    SQLite version 3.8.0.2 2013-09-03 17:11:13
-    Enter ".help" for instructions
-    Enter SQL statements terminated with a ";"
-    sqlite> UPDATE file SET size = -1;
-    sqlite> .q
-    $ tmsu repair
-
-TMSU will notice that the file sizes on disk are not the -1 we updated the database with and so will recalculate them using the new algorithm.
+    tmsu repair --unmodified
 
 Algorithm Details
 -----------------
@@ -74,3 +66,8 @@ The dynamic versions of the above algorithms behave differently for files larger
 
   * 'symlinkTargetName' should be used when using Git Annex with a vanilla hash function, such as SHA256.
   * 'symlinkTargetNameNoExt' should be used when using Git Annex with a hash function that suffixes the file extension, such as SHA256E.
+
+Directories
+-----------
+
+Currently fingerprints are not stored for directories as this means calculating the fingerprints for all of the contained files (recursively) in a predictable order which may be very slow on a large directory. However, I would like to (re)introduce directory fingerprints using a different configurable algorithm than files. It may be that using the files' sizes is sufficient to provide useful directory fingerprinting.
