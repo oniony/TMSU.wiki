@@ -59,6 +59,8 @@ Setting
 
 Configures TMSU's behaviour.
 
+Since 0.4.3
+
 Name |Type|Primary Key|
 -----|----|-----------|
 name |text|✓          |
