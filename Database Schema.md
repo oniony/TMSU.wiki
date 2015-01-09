@@ -63,10 +63,10 @@ Setting
 
 Configures TMSU's behaviour.
 
-Name |Type|Primary Key|
------|----|-----------|
-name |text|✓          |
-value|text|           |
+Name |Type|Primary Key|Comment|
+-----|----|-----------|-------|
+name |text|✓          |       |
+value|text|           |       |
 
 *Since v0.4.0*
 
@@ -75,12 +75,12 @@ Version
 
 This records the TMSU schema version.
 
-When TMSU starts it check the version stored in this table to see if the schema is up-to-date.
+When TMSU starts it checks the version stored in this table to see if the schema is up-to-date. There should only ever be a single row in this table.
 
-Name    |Type  |Primary Key|
---------|------|-----------|
-major   |text  |✓          |
-minor   |text  |✓          |
-revision|number|✓          |
+Name    |Type  |Primary Key|Comment|
+--------|------|-----------|-------|
+major   |text  |✓          |       |
+minor   |text  |✓          |       |
+revision|number|✓          |       |
 
 *Since v0.5.0*
