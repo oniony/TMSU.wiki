@@ -92,7 +92,7 @@ The default database is in `~/.tmsu/default.db`.
 Can I override the default database?
 ------------------------------------
 
-Yes. See [Switching Databases].
+Yes. See [Switching Databases](Switching Databases).
 
 What format is the database?
 ----------------------------
