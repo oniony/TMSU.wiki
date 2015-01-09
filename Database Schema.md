@@ -45,6 +45,8 @@ Name          |Type   |Primary Key|Comment
 tag_id        |integer|✓          |
 implied_tag_id|integer|✓          |
 
+*Since v0.2.0*
+
 Query
 -----
 
@@ -54,12 +56,31 @@ Name|Type|Primary Key|Comment
 ----|----|-----------|-------
 text|text|✓          |the query text (e.g. 'apple and pear')
 
+*Since v0.3.0*
+
 Setting
 -------
 
 Configures TMSU's behaviour.
 
-Name |Type|Primary Key|
------|----|-----------|
-name |text|✓          |
-value|text|           |
+Name |Type|Primary Key|Comment|
+-----|----|-----------|-------|
+name |text|✓          |       |
+value|text|           |       |
+
+*Since v0.4.0*
+
+Version
+-------
+
+This records the TMSU schema version.
+
+When TMSU starts it checks the version stored in this table to see if the schema is up-to-date. There should only ever be a single row in this table.
+
+Name    |Type  |Primary Key|Comment|
+--------|------|-----------|-------|
+major   |text  |✓          |       |
+minor   |text  |✓          |       |
+revision|number|✓          |       |
+
+*Since v0.5.0*
