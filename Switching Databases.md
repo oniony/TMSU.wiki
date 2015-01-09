@@ -1,7 +1,7 @@
 There are several ways to specify the database for TMSU to use:
 
 1. Default database file (`~/.tmsu/default.db`)
-2. Local database file (`./.tmsu/db`, `../.tmsu/db`, &c.)
+2. Local database file (`/some/path/.tmsu/db`)
 3. Environment variable (`TMSU_DB`)
 4. Command-line option (`--database`)
 
