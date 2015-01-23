@@ -3,13 +3,16 @@ In Progress
 
 *This is the task that I am currently working on.*
 
-* Fingerprints of directories.
+* 'config' command for changing settings
+    - Update Zsh completion
 
 High
 ----
 
 *This is the stuff I hope to work on next.*
 
+* Fingerprints of directories.
+    - `repair` is not repairing directories
 * Split out API so TMSU can be embedded in other programs.
     - This could be the storage layer or maybe a layer above.
     - A lot of logic from the cli layer needs to be moved down to API.
