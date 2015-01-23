@@ -3,9 +3,6 @@ In Progress
 
 *This is the task that I am currently working on.*
 
-* 'config' command for changing settings
-    - Update Zsh completion
-
 High
 ----
 
