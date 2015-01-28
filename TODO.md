@@ -8,25 +8,28 @@ High
 
 *This is the stuff I hope to work on next.*
 
-* Fingerprints of directories.
-    - `repair` is not repairing directories
 * Split out API so TMSU can be embedded in other programs.
     - This could be the storage layer or maybe a layer above.
-    - A lot of logic from the cli layer needs to be moved down to API.
+    - A lot of logic from the CLI layer needs to be moved down to API.
+* Fingerprints of directories.
+    - `repair` is not repairing directories
 * Windows support
     - Evaluate Dokan for Windows support.
     - Ensure 'repair' file move detection works (as it uses / for root).
 * Testing
     - Improve unit-test coverage, especially on 'files' subcommand.
     - Add benchmarks
+* Case insensitive tag matching.
 
 Medium
 ------
 
 *These tasks I hope to work on soon.*
 
+* Wildcards when matching tags, e.g. `tmsu files she*` would show files
+  matching 'sheep', 'sherbet' and 'shenanigans'.
 * Use Markdown instead of homegrown markup
-* Sort values (at least) numerically.
+* Sort values (maybe tags too) numerically where values contain numbers.
 * Issue #5: meta-tags (make the values the tags)
 * Go Lint
     - On GitHub
@@ -56,6 +59,7 @@ Low
 
 *These tasks I hope to do one day but are not currently a priority.*
 
+* Filesystem watcher.
 * Support for whitespace in tag names/values
     - Investigate supporting spaces in tag values.
     - Handle apostrophes in queries, i.e. quoted strings.
