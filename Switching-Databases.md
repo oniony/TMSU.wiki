@@ -23,11 +23,11 @@ TMSU will look for a database named `.tmsu/db` under the current working directo
     /home/.tmsu/db
     /.tmsu/db
 
-This allows you to have a TMSU database for a particular set of files. To set up such a database, simple create the directory and an empty database file:
+This allows you to have a TMSU database for a particular set of files. To set up such a database, use the 'init' subcommand, which will create a new database under the current working directory:
 
-    $ mkdir .tmsu && touch .tmsu/db
-
-(I'm toying with the idea of adding an `init` subcommand to create a local database file but it is not implemented yet.)
+    $ cd /some/path
+    $ tmsu init
+    Creating new database at '/some/path/.tmsu/db'.
 
 Environment Variable
 ====================
