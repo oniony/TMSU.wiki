@@ -7,30 +7,30 @@ per-database settings can be entered.
 Making Changes
 ==============
 
-To change a setting you will need to use the Sqlite3 tooling as TMSU currently
-provides no way to modify these settings itself.
+To change a setting use the 'config' subcommand. Without arguments 'config' will list the current settings from the database, if present, or from the defaults.
 
-For example, in the following example we turn off automatic tag creation:
+    $ tmsu config
+    autoCreateTags=yes
+    autoCreateValues=yes
+    fileFingerprintAlgorithm=dynamic:SHA256
+    directoryFingerprintAlgorithm=none
 
-    $ sqlite3 ~/.tmsu/default.db
-    ...
-    sqlite> insert or replace into setting values ('autoCreateTags', 'no');
-    sqlite> select * from setting;
-    name|value
-    autoCreateTags|no
-    sqlite> .q
+To change a setting, assign a new value using '='. For example, to turn off automatic tag creation:
 
-List of Settings
-================
+    $ tmsu config autoCreateTags=no
+
+Settings Explained
+==================
 
 Fingerprint Algorithm
 ---------------------
 
-`fingerprintAlgorithm`: the fingerprint algorithm TMSU uses to identify files by their contents.
+`fileFingerprintAlgorithm`: the fingerprint algorithm TMSU uses to identify files by their contents.
 See [Fingerprint Algorithms](Fingerprint Algorithms).
 
 Permitted values:
 
+  * `none`
   * `SHA256`
   * `MD5`
   * `SHA1`
@@ -39,6 +39,16 @@ Permitted values:
   * `dynamic:SHA1`
   * `symlinkTargetName`
   * `symlinkTargetNameNoExt`
+
+`directoryFingerprintAlgorithm`: the fingerprint algorithm TMSU uses to identify directories by their contents.
+
+Permitted values:
+
+  * `none`
+  * `dynamic:sumSizes`
+  * `sumSizes`
+
+*Note: directory fingerprinting is a work in progress. Whilst fingerprints can be calculated for directories they cannot currently identified when moved by 'repair'.*
 
 Automatic Tag Creation
 ----------------------
