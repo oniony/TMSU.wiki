@@ -3,8 +3,6 @@ In Progress
 
 *This is the task that I am currently working on.*
 
-* Repairing a moved file should merge tags.
-* Database locked by VFS.
 * 'mount' without arguments no longer lists the mount table.
 
 High
@@ -13,6 +11,10 @@ High
 *This is the stuff I hope to work on next.*
 
 * Case insensitive flag on 'files'.
+* Repairing a moved file should merge tags.
+
+*Post 0.5.0*
+
 * Split out API so TMSU can be embedded in other programs.
     - This could be the storage layer or maybe a layer above.
     - A lot of logic from the CLI layer needs to be moved down to API.
