@@ -3,18 +3,19 @@ In Progress
 
 *This is the task that I am currently working on.*
 
-* 'mount' without arguments no longer lists the mount table.
-
 High
 ----
 
 *This is the stuff I hope to work on next.*
 
-* Case insensitive flag on 'files'.
-* Repairing a moved file should merge tags.
+* Spaces in mountpoints not handled by 'mount'
+    - general solution for handling control chars in filenames (maybe something in std lib)
 
 *Post 0.5.0*
 
+* Facility for converting tags to values.
+    - e.g. '2015' to 'year=2015'
+* Implications should support values.
 * Split out API so TMSU can be embedded in other programs.
     - This could be the storage layer or maybe a layer above.
     - A lot of logic from the CLI layer needs to be moved down to API.
@@ -33,11 +34,17 @@ Medium
 
 *These tasks I hope to work on soon.*
 
-* Wildcards when matching tags, e.g. `tmsu files she*` would show files
+* Issue #20: Repairing a moved file should merge tags.
+    - is this really a good idea? A repaired moved file requires an untagged file which, by definition, has no tags.
+* Issue #19: wildcards when matching tags, e.g. `tmsu files she*` would show files
   matching 'sheep', 'sherbet' and 'shenanigans'.
+* Issue #18: include case insensitive flag
+    - as part of wildcard work
 * Use Markdown instead of homegrown markup
 * Sort values (maybe tags too) numerically where values contain numbers.
 * Issue #5: meta-tags (make the values the tags)
+* Issue #22: ability to tag objects within files.
+    - tmsu tag /some/path#bob hat sunglasses
 * Go Lint
     - On GitHub
 * Code generation
