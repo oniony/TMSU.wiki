@@ -3,6 +3,8 @@ In Progress
 
 *This is the task that I am currently working on.*
 
+* Issue #23: 'files' is slow
+
 High
 ----
 
