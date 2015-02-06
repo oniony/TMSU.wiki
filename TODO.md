@@ -3,9 +3,6 @@ In Progress
 
 *This is the task that I am currently working on.*
 
-* Spaces in mountpoints not handled by 'mount'
-    - general solution for handling control chars in filenames (maybe something in std lib)
-
 High
 ----
 
