@@ -9,9 +9,6 @@ High
 *This is the stuff I hope to work on next.*
 
 * Issue #23: 'files' is slow
-
-*Post 0.5.0*
-
 * Facility for converting tags to values.
     - e.g. '2015' to 'year=2015'
 * Implications should support values.
