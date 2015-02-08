@@ -3,6 +3,8 @@ In Progress
 
 *This is the task that I am currently working on.*
 
+* Issue #12: sorting of 'files' output
+
 High
 ----
 
@@ -30,6 +32,7 @@ Medium
 
 *These tasks I hope to work on soon.*
 
+* Option on 'files' to show tags for files that match query.
 * Issue #20: Repairing a moved file should merge tags.
     - is this really a good idea? A repaired moved file requires an untagged file which, by definition, has no tags.
 * Issue #19: wildcards when matching tags, e.g. `tmsu files she*` would show files
