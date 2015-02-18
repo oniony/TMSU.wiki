@@ -3,14 +3,13 @@ In Progress
 
 *This is the task that I am currently working on.*
 
-* Issue #12: sorting of 'files' output
+* Issue #23: 'files' is slow
 
 High
 ----
 
 *This is the stuff I hope to work on next.*
 
-* Issue #23: 'files' is slow
 * Facility for converting tags to values.
     - e.g. '2015' to 'year=2015'
 * Implications should support values.
