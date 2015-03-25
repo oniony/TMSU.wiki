@@ -3,15 +3,17 @@ In Progress
 
 *This is the task that I am currently working on.*
 
-* Issue #23: 'files' is slow
+* Rework storage layer to improve transactionality.
 
 High
 ----
 
 *This is the stuff I hope to work on next.*
 
+* Issue #23: 'files' is slow
 * Facility for converting tags to values.
     - e.g. '2015' to 'year=2015'
+    - perhaps via 'rename' subcommand
 * Implications should support values.
 * Split out API so TMSU can be embedded in other programs.
     - This could be the storage layer or maybe a layer above.
