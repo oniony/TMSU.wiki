@@ -3,8 +3,6 @@ In Progress
 
 *This is the task that I am currently working on.*
 
-* Rework storage layer to improve transactionality.
-
 High
 ----
 
