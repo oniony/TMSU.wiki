@@ -4,8 +4,9 @@ In Progress
 *This is the task that I am currently working on.*
 
 * Split out API so TMSU can be embedded in other programs.
-    - This could be the storage layer or maybe a layer above.
-    - A lot of logic from the CLI layer needs to be moved down to API.
+    - Rename storage layer to API.
+    - Reposition database layer.
+    - Move core and CLI into separate sub-projects.
 
 High
 ----
