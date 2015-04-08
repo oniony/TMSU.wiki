@@ -1,6 +1,6 @@
 There are several ways to specify the database for TMSU to use:
 
-1. Default database file (`~/.tmsu/default.db`)
+1. Default database file (`$HOME/.tmsu/default.db`)
 2. Local database file (`/some/path/.tmsu/db`)
 3. Environment variable (`TMSU_DB`)
 4. Command-line option (`--database`)
@@ -10,7 +10,7 @@ The default database is perfectly usable for many users. Users with multiple dis
 Default Database
 ================
 
-By default TMSU uses a database at `~/.tmsu/default.db`. If this database does not exist then it will be created automatically. The default database is only used if none of the other methods are used.
+By default TMSU uses a database at `$HOME/.tmsu/default.db`. If this database does not exist then it will be created automatically. The default database is only used if none of the other methods are used.
 
 Local Database
 ==============
