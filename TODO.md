@@ -3,6 +3,10 @@ In Progress
 
 *This is the task that I am currently working on.*
 
+* Split out API so TMSU can be embedded in other programs.
+    - This could be the storage layer or maybe a layer above.
+    - A lot of logic from the CLI layer needs to be moved down to API.
+
 High
 ----
 
@@ -13,9 +17,6 @@ High
     - e.g. '2015' to 'year=2015'
     - perhaps via 'rename' subcommand
 * Implications should support values.
-* Split out API so TMSU can be embedded in other programs.
-    - This could be the storage layer or maybe a layer above.
-    - A lot of logic from the CLI layer needs to be moved down to API.
 * Fingerprints of directories.
     - `repair` is not repairing directories
 * Windows support
