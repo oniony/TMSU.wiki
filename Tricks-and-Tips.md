@@ -1,7 +1,7 @@
 Query for files and show all of the tags for each match
 ---
 
-    $ tmsu files photograph country = switzerland | xargs tmsu tags
+    $ tmsu files photograph country | xargs tmsu tags
     /home/fred/photos/DCSC-142.jpg: country=uk daytime good landscape photo manual-focus
     ...
 
