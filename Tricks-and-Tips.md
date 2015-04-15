@@ -5,7 +5,7 @@ Query for files and show all of the tags for each match
     /home/fred/photos/DCSC-142.jpg: country=uk daytime good landscape photo manual-focus
     ...
 
-Move a File
+Move a file
 ---
 
 TMSU promises to not alter your files so it has no in-built functionality for moving files on the filesystem. However it does now ship with a script `tmsu-fs-mv` to make the process of moving a file whilst keeping the database updated easier. This script is available in the [`misc/bin`](https://github.com/oniony/TMSU/blob/master/misc/bin/) directory.
@@ -17,31 +17,28 @@ For earlier versions, or to do this manually, run the following:
 Repair moved files
 ---
 
-Give both the old path (or a parent) and the new path (or parent). The following
-move:
+It's possible to repair files that have been already moved on disk. TMSU stores the fingerprint (cryptographic hash) of the files so that it can identify where files have been moved to, providing they have not been altered.
+
+The following move:
 
     $ mv /path/to/some/file.ext /path/to/new/location/newname.ext
 
 Can be repaired explicitly:
 
-    $ tmsu repair /path/to/some/file.ext /path/to/new/location/newname.ext
+    $ tmsu repair --manual /path/to/some/file.ext /path/to/new/location/newname.ext
 
 Or more generally:
 
-    $ tmsu repair /path/to/some path/to/new/location
-
-Or, where there is a common parent:
-
-    $ tmsu repair /path/to
+    $ tmsu repair /path/to/new
 
 List untagged files in the current directory
 ---
 
-    $ find . -maxdepth 1 -print0 | xargs -0 -eof tmsu tags | grep ": \$"
-
-Or, in 0.5 or later:
-
     $ tmsu untagged
+
+In earlier versions this can be achieved with the following command:
+
+    $ find . -maxdepth 1 -print0 | xargs -0 -eof tmsu tags | grep ": \$"
 
 Include untagged files in a negative query
 ---
