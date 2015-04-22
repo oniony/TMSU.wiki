@@ -8,11 +8,15 @@ Query for files and show all of the tags for each match
 Move a File
 ---
 
-To move a file on disk and ensure it gets update in the TMSU database you can create a script:
+TMSU does not include this functionality because TMSU promises not alter your files.
+However TMSU now ships with a script that combines the filesystem and TMSU operation
+into one convenient command:
+
+    tmsu-fs-mv
+
+The script performs the following basic operation:
 
     mv $1 $2 && tmsu repair --manual $1 $2
-
-(The reason this currently does not exist a command in TMSU is that TMSU currently does not modify your files on disk. TMSU will soon ship with scripts for such operations, see [issue #35](https://github.com/oniony/TMSU/issues/35).
  
 Repair moved files
 ---
