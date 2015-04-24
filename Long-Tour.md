@@ -113,7 +113,7 @@ Queries can also made based on the values of tags:
     $ tmsu files "year > 2010"
     artichoke.jpg  avocado.jpg
 
-Because my shell interprets the `>` operator as a stream redirect I had to place the query in quotes. Alternatively the character could have been escaped or the alternative operator names used:
+Because my shell interprets the `>` operator as a stream redirect I had to place the query in quotes. Alternatively the character could have been escaped with a backslash or the alternative, textual operator names used:
 
     $ tmsu files year \> 2010
     artichoke.jpg  avocado.jpg
