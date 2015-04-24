@@ -23,6 +23,18 @@ mod_time   |datetime|           |used to detect modified files
 size       |integer |           |used to detect modified files
 is_dir     |boolean |           |
 
+Value
+-----
+
+A tag value.
+
+Name       |Type    |Primary Key|Comment
+-----------|--------|-----------|-------
+id         |integer |✓          |
+name       |text    |           |
+
+*Since v0.4.0*
+
 File Tag
 --------
 
@@ -32,6 +44,7 @@ Name       |Type    |Primary Key|Comment
 -----------|--------|-----------|-------
 file_id    |integer |✓          |
 tag_id     |integer |✓          |
+value_id   |integer |✓          |
 
 Implication
 -----------
