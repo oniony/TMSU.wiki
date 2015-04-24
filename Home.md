@@ -14,7 +14,6 @@ Tours
 =====
 
 * The [Quick Tour](http://tmsu.org/) gives you an overview of TMSU usage.
-* The [Long Tour](Long Tour) is a work-in-progress but will ultimately cover all of TMSU's functionality.
 
 Documentation
 =============
