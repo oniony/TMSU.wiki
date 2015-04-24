@@ -52,3 +52,5 @@ Tagging Directories
 Directories can be tagged in the same way as files. By default only the directory entry itself is tagged, the files inside are not added to the database. This is often fine but should you wish to also tag the files inside then use the `--recursive` option:
 
     $ tmsu tag --recursive ~/art
+
+See [Handling Directories](Handling Directories) for more information.
