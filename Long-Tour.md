@@ -1,3 +1,12 @@
+Creating Tags
+=============
+
+By default tags are created automatically when files are tagged. However it is possible to create tags manually:
+
+    $ tmsu tag --create small medium large
+
+When automatic tag creation is turned off then new tags must be created this way.
+
 Tagging Files
 =============
 
@@ -25,9 +34,3 @@ To tag files with the same set of tags as other files use the `--from` option:
     $ tmsu tag --from=apple.jpg grapefruit.jpg
     $ tmsu tags grapefruit.jpg
     art  drawing  fruit
-
-Occasionally you may wish to create a tag without actually applying that tag to any files:
-
-    $ tmsu tag --create small medium large
-
-This is especially useful if automatic tag creation is disabled as this is then the only way to create a new tag.
