@@ -5,7 +5,7 @@ By default tags are created automatically when files are tagged. However it is p
 
     $ tmsu tag --create small medium large
 
-When automatic tag creation is turned off then new tags must be created this way.
+When automatic tag creation is turned off then new tags must be created in this way.
 
 Tagging Files
 =============
