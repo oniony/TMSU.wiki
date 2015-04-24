@@ -119,3 +119,21 @@ Because my shell interprets the `>` operator as a stream redirect I had to place
     artichoke.jpg  avocado.jpg
     $ tmsu files year gt 2010
     artichoke.jpg  avocado.jpg
+
+Retrieve files or directories only
+----------------------------------
+
+Sometimes you may only be interested in directories or files. You can limit what items are returned using the `--file` and `--directory` options:
+
+    $ tmsu files --file music
+    01-woohoo.mp3  02-bliss.mp3
+    $ tmsu files --directory music
+    TheSheep-Baaah
+
+Files by path
+-------------
+
+To limit the files retrieved to those under a particular use the `--path` option:
+
+    $ tmsu files --path=. animals
+    lion.mpg
