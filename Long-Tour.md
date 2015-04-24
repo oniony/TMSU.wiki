@@ -14,8 +14,8 @@ The 'new tag' messages let you know that TMSU has automatically created the tags
 
 To tag multiple files, use the `--tags` option, which allows you to put the list of tags first:
 
-    $ tmsu tag --tags "fruit art drawing" banana.jpg apple.jpg pomegranate.jpg
-    $ tmsu tags banana.jpg apple.jpg pomegranate.jpg
+    $ tmsu tag --tags "fruit art drawing" *.jpg
+    $ tmsu tags *.jpg
     apple.jpg: art drawing fruit
     banana.jpg: art drawing fruit
     pomegranate.jpg: art drawing fruit
@@ -25,3 +25,9 @@ To tag files with the same set of tags as other files use the `--from` option:
     $ tmsu tag --from=apple.jpg grapefruit.jpg
     $ tmsu tags grapefruit.jpg
     art  drawing  fruit
+
+Occasionally you may wish to create a tag without actually applying that tag to any files:
+
+    $ tmsu tag --create small medium large
+
+This is especially useful if automatic tag creation is disabled as this is then the only way to create a new tag.
