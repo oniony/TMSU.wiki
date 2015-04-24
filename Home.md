@@ -10,8 +10,8 @@ TMSU's virtual file system does not store your files: it merely provides an alte
 
 If you are going to put time and effort into carefully cataloging your files then you want to know that this effort is not going to be tied up in some proprietary format. TMSU uses an underlying [SQLite](http://www.sqlite.org/) database which can be accessed directly using the SQLite tooling.
 
-Tours
-=====
+Tour
+====
 
 * The [Quick Tour](http://tmsu.org/) gives you an overview of TMSU usage.
 
