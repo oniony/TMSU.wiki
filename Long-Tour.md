@@ -29,7 +29,18 @@ To tag multiple files, use the `--tags` option, which allows you to put the list
     banana.jpg: art drawing fruit
     pomegranate.jpg: art drawing fruit
 
-To tag files with the same set of tags as other files use the `--from` option:
+If you have a large number of files to tag with different tags then you can read the file and tag information from standard input:
+
+    $ tmsu tag -
+    pear.jpg art drawing fruit
+    tree.jpg art painting
+    ^D
+
+The most common use for this feature is to read tagging information from a text file:
+
+    $ tmsu tag - <taggings.txt
+
+To copy tags from another file use the `--from` option:
 
     $ tmsu tag --from=apple.jpg grapefruit.jpg
     $ tmsu tags grapefruit.jpg
