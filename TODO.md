@@ -13,16 +13,17 @@ High
       renamed and marketed as such.
     - Reposition database layer
     - Move core and CLI into separate sub-projects
+* Escape whitespace with ls style -b option
 * Issue #23: 'files' is slow
+* Implications should support values
 * Facility for converting tags to values
     - e.g. '2015' to 'year=2015'
     - perhaps via 'rename' subcommand
-* Implications should support values
-* Fingerprints of directories
-    - `repair` is not repairing directories
 * Windows support
     - Evaluate Dokan for Windows support
     - Ensure 'repair' file move detection works (as it uses / for root)
+* Fingerprints of directories
+    - `repair` is not repairing directories
 * Testing
     - Improve unit-test coverage, especially on 'files' subcommand
     - Add benchmarks
@@ -49,7 +50,6 @@ Medium
     - On GitHub
 * Code generation
     - http://clipperhouse.github.io/gen/
-* Escape whitespace with ls style -b option
 * Subcommand aliases and unambiguous shortening
 * Option on 'tags -a' for listing tags that have values
     - should it do this by default?
