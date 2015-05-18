@@ -3,16 +3,16 @@ In Progress
 
 *This is the task that I am currently working on.*
 
-* Split out API so TMSU can be embedded in other programs
-    - Add API layer
-    - Reposition database layer
-    - Move core and CLI into separate sub-projects
-
 High
 ----
 
 *This is the stuff I hope to work on next.*
 
+* Split out API so TMSU can be embedded in other programs
+    - I'm thinking, now, that the 'storage' layer is already an API. Perhaps it would be better
+      renamed and marketed as such.
+    - Reposition database layer
+    - Move core and CLI into separate sub-projects
 * Issue #23: 'files' is slow
 * Facility for converting tags to values
     - e.g. '2015' to 'year=2015'
