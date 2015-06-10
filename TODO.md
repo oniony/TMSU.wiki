@@ -10,6 +10,7 @@ High
 
 *This is the stuff I hope to work on next.*
 
+* Convert unit-tests that test the CLI interface to be shell run integration tests.
 * Split out API so TMSU can be embedded in other programs
     - I'm thinking, now, that the 'storage' layer is already an API. Perhaps it would be better
       renamed and marketed as such.
