@@ -3,6 +3,7 @@ In Progress
 
 *This is the task that I am currently working on.*
 
+* Convert unit-tests that test the CLI interface to be shell run integration tests.
 * Issue #39: Tag values are difficult to work with.
 
 High
@@ -10,7 +11,6 @@ High
 
 *This is the stuff I hope to work on next.*
 
-* Convert unit-tests that test the CLI interface to be shell run integration tests.
 * Split out API so TMSU can be embedded in other programs
     - I'm thinking, now, that the 'storage' layer is already an API. Perhaps it would be better
       renamed and marketed as such.
