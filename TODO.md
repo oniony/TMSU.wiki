@@ -6,6 +6,8 @@ In Progress
 * Issue #39: Tag values are difficult to work with
     * Need to get 'files' command to correctly identify implied tags when using <, <=, >, >=
     * Ensure 'repair --rationalize' doesn't get broken
+* Tag values do not always get automatically deleted, e.g. if implication is deleted.
+    * I think perhaps give up with the whole automatic value deletion thing. It's inconsintent with tags anyhow.
 
 High
 ----
