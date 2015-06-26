@@ -3,7 +3,9 @@ In Progress
 
 *This is the task that I am currently working on.*
 
-* Issue #39: Tag values are difficult to work with.
+* Issue #39: Tag values are difficult to work with
+    * Need to get 'files' command to correctly identify implied tags when using <, <=, >, >=
+    * Ensure 'repair --rationalize' doesn't get broken
 
 High
 ----
