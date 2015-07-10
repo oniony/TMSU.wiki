@@ -4,16 +4,14 @@ In Progress
 *This is the task that I am currently working on.*
 
 * Issue #39: Tag values are difficult to work with
-    * Need to get 'files' command to correctly identify implied tags when using <, <=, >, >=
     * Ensure 'repair --rationalize' doesn't get broken
-* Tag values do not always get automatically deleted, e.g. if implication is deleted.
-    * I think perhaps give up with the whole automatic value deletion thing. It's inconsintent with tags anyhow.
 
 High
 ----
 
 *This is the stuff I hope to work on next.*
 
+* Get rid of any 1=1 in SQL.
 * Split out API so TMSU can be embedded in other programs
     - I'm thinking, now, that the 'storage' layer is already an API. Perhaps it would be better
       renamed and marketed as such.
