@@ -19,7 +19,6 @@ High
     - Move core and CLI into separate sub-projects
 * Escape whitespace with ls style -b option
 * Issue #23: 'files' is slow
-* Implications should support values
 * Facility for converting tags to values
     - e.g. '2015' to 'year=2015'
     - perhaps via 'rename' subcommand
