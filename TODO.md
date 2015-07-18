@@ -3,15 +3,11 @@ In Progress
 
 *This is the task that I am currently working on.*
 
-* Issue #39: Tag values are difficult to work with
-    * Ensure 'repair --rationalize' doesn't get broken
-
 High
 ----
 
 *This is the stuff I hope to work on next.*
 
-* Get rid of any 1=1 in SQL.
 * Split out API so TMSU can be embedded in other programs
     - I'm thinking, now, that the 'storage' layer is already an API. Perhaps it would be better
       renamed and marketed as such.
