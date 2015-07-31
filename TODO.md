@@ -33,13 +33,12 @@ Medium
 
 *These tasks I hope to work on soon.*
 
+* Issue #40: symlinkTargetNameNoExt: Fall back on regular hashing for regular files.
 * Option on 'files' to show tags for files that match query
 * Issue #20: Repairing a moved file should merge tags
     - is this really a good idea? A repaired moved file requires an untagged file which, by definition, has no tags
 * Issue #19: wildcards when matching tags, e.g. `tmsu files she*` would show files
   matching 'sheep', 'sherbet' and 'shenanigans'
-* Issue #18: include case insensitive flag
-    - as part of wildcard work
 * Use Markdown instead of homegrown markup
 * Sort values (maybe tags too) numerically where values contain numbers
 * Issue #5: meta-tags (make the values the tags)
@@ -72,9 +71,10 @@ Low
 
 *These tasks I hope to do one day but are not currently a priority.*
 
+* Issue #43: subtle difference between 'year != 2015' and 'not year == 2015'
 * Filesystem watcher
 * Support for whitespace in tag names/values
-    - Investigate supporting spaces in tag values
+    - Investigate supporting spaces in tag values (issue #37)
     - Handle apostrophes in queries, i.e. quoted strings
     - Issue #69: Add comma as tag delimiter in --tags form of subcommands
 * Expanded auto-tags phase 2
