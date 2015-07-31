@@ -9,7 +9,7 @@ It stands for *Tag My Shit Up*.
 How can I report a bug or make a suggestion?
 --------------------------------------------
 
-Either log it in the project tracker or email the mailing-list [ml@tmsu.org](mailto:ml@tmsu.org).
+Either log it in the [issue tracker](//github.com/oniony/TMSU/issues) or email the mailing-list [ml@tmsu.org](mailto:ml@tmsu.org).
 
 What similar programs are there?
 --------------------------------
