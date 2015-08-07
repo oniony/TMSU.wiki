@@ -56,9 +56,9 @@ Auto-application of a tag when another is applied.
 Name            |Type   |Primary Key|Comment
 ----------------|-------|-----------|-------
 tag_id          |integer|✓          |
-value_id        |integer|✓          | *since v0.6.0*
+value_id        |integer|✓          | *Since v0.6.0*
 implied_tag_id  |integer|✓          |
-implied_value_id|integer|✓          | *since v0.6.0*
+implied_value_id|integer|✓          | *Since v0.6.0*
 
 *Since v0.2.0*
 
