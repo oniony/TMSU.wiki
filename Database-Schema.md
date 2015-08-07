@@ -94,9 +94,8 @@ When TMSU starts it checks the version stored in this table to see if the schema
 
 Name    |Type  |Primary Key|Comment|
 --------|------|-----------|-------|
-major   |text  |✓          |       |
-minor   |text  |✓          |       |
-patch   |text  |✓          |       |
-revision|number|✓          |       |
+major   |number|✓          |       |
+minor   |number|✓          |       |
+patch   |number|✓          |       |
 
 *Since v0.5.0*
