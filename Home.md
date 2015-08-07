@@ -46,8 +46,7 @@ Technical Details
 -----------------
 
 * [Database Schema](Database Schema): the TMSU Sqlite3 database schema.
-* [Tag Names](Tag Names): supported and illegal names.
-* [Tag Values](Tag Values): supported and illegal values.
+* [Tag and Value Names](Tag and Value Names): supported and illegal names.
 
 Development
 ===========
