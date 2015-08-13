@@ -13,7 +13,6 @@ High
       renamed and marketed as such.
     - Reposition database layer
     - Move core and CLI into separate sub-projects
-* Escape whitespace with ls style -b option
 * Issue #23: 'files' is slow
 * Facility for converting tags to values
     - e.g. '2015' to 'year=2015'
