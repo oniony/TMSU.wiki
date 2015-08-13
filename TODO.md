@@ -3,7 +3,7 @@ In Progress
 
 *This is the task that I am currently working on.*
 
-Integration tests covering tag/value names.
+* Integration tests covering tag/value names.
 
 High
 ----
