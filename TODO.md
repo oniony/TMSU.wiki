@@ -3,12 +3,9 @@ In Progress
 
 *This is the task that I am currently working on.*
 
-* Integration tests covering tag/value names.
-* subcommand files to render = delimiter in colour (when colour turned on)
+* `files` to render `=` delimiter in colour (when colour turned on)
 * facility for customizing the TMSU colours (à la LS_COLORS).
 * fix bug with tag --tags not handling whitespace (and presumably literal =).
-* test coverage for all problematic characters.
-* Zsh completion to correctly escape characters that are used by the shell.
 * update wiki on names and explain how to handle both shell and TMSU escapes for problematic characters.
 
 High
