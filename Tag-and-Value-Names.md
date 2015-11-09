@@ -44,8 +44,7 @@ Some characters, such as the comparison operators and space characters, need to 
 
 Working with the comparison operator and space characters can be tricky, as the number of backslashes you need may not be immediately obvious.
 
-Zsh Examples
-------------
+### Zsh Examples
 
 To tag a file with tag `a` and value `b`, the following are all equivalent:
 
