@@ -3,8 +3,6 @@ In Progress
 
 *This is the task that I am currently working on.*
 
-* Update wiki on names and explain how to handle both shell and TMSU escapes for problematic characters.
-
 High
 ----
 
