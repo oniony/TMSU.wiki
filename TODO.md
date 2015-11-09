@@ -3,6 +3,9 @@ In Progress
 
 *This is the task that I am currently working on.*
 
+* `files` to render `=` delimiter in colour (when colour turned on)
+* facility for customizing the TMSU colours (à la LS_COLORS).
+
 High
 ----
 
@@ -32,8 +35,6 @@ Medium
 
 *These tasks I hope to work on soon.*
 
-* `files` to render `=` delimiter in colour (when colour turned on)
-* facility for customizing the TMSU colours (à la LS_COLORS).
 * Issue #40: symlinkTargetNameNoExt: Fall back on regular hashing for regular files.
 * Option on 'files' to show tags for files that match query
 * Issue #20: Repairing a moved file should merge tags
