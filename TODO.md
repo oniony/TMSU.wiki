@@ -3,8 +3,9 @@ In Progress
 
 *This is the task that I am currently working on.*
 
-* `files` to render `=` delimiter in colour (when colour turned on)
-* facility for customizing the TMSU colours (à la LS_COLORS).
+* Facility for converting tags to values
+    - e.g. '2015' to 'year=2015'
+    - perhaps via 'rename' subcommand
 
 High
 ----
@@ -17,9 +18,6 @@ High
     - Reposition database layer
     - Move core and CLI into separate sub-projects
 * Issue #23: 'files' is slow
-* Facility for converting tags to values
-    - e.g. '2015' to 'year=2015'
-    - perhaps via 'rename' subcommand
 * Windows support
     - Evaluate Dokan for Windows support
     - Ensure 'repair' file move detection works (as it uses / for root)
