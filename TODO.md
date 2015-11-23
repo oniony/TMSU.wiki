@@ -72,7 +72,6 @@ Low
 
 *These tasks I hope to do one day but are not currently a priority.*
 
-* Issue #43: subtle difference between 'year != 2015' and 'not year == 2015'
 * Filesystem watcher
 * Support for whitespace in tag names/values
     - Investigate supporting spaces in tag values (issue #37)
