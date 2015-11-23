@@ -3,9 +3,8 @@ In Progress
 
 *This is the task that I am currently working on.*
 
-* Facility for converting tags to values
-    - e.g. '2015' to 'year=2015'
-    - perhaps via 'rename' subcommand
+* Issue #40: symlinkTargetName[NoExt] to fall back to regular hashing on regular files
+    - Split out configuration of algorithm for symbolic links
 
 High
 ----
@@ -18,6 +17,9 @@ High
     - Reposition database layer
     - Move core and CLI into separate sub-projects
 * Issue #23: 'files' is slow
+* Facility for converting tags to values
+    - e.g. '2015' to 'year=2015'
+    - perhaps via 'rename' subcommand
 * Windows support
     - Evaluate Dokan for Windows support
     - Ensure 'repair' file move detection works (as it uses / for root)
