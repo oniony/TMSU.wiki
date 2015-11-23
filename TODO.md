@@ -35,7 +35,6 @@ Medium
 
 *These tasks I hope to work on soon.*
 
-* Issue #40: symlinkTargetNameNoExt: Fall back on regular hashing for regular files.
 * Option on 'files' to show tags for files that match query
 * Issue #20: Repairing a moved file should merge tags
     - is this really a good idea? A repaired moved file requires an untagged file which, by definition, has no tags
