@@ -3,8 +3,8 @@ In Progress
 
 *This is the task that I am currently working on.*
 
-* Issue #40: symlinkTargetName[NoExt] to fall back to regular hashing on regular files
-    - Split out configuration of algorithm for symbolic links
+* Issue #58: Allow slashes in tags/values.
+    - Especially values
 
 High
 ----
