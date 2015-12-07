@@ -6,6 +6,11 @@ What does TMSU stand for?
 
 It stands for *Tag My Shit Up*.
 
+How is TMSU pronounced?
+-----------------------
+
+It's somewhere between *tiramisu* and a sudden and unexpected sneeze.
+
 How can I report a bug or make a suggestion?
 --------------------------------------------
 
