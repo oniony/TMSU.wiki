@@ -59,7 +59,7 @@ Yes. (It was developed on Arch Linux.)
 Does TMSU work on BSD?
 ----------------------
 
-Probably. I do not have a BSD installation to test it on so cannot say for certain.
+One of TMSU's dependencies, the go bindings for FUSE (http://github.com/hanwen/go-fuse) cannot be compiled on FreeBSD. See https://github.com/hanwen/go-fuse/issues/85 for more information.
 
 Is TMSU available for Windows?
 ------------------------------
