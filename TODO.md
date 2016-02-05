@@ -1,4 +1,4 @@
-*Been a bit busy at work and with my elderly parents moving house, so not got much done recently. Going to try and find some time to plough through some of this stuff. I'm going to try and get the `files` command a bit quicker for simple queries next.*
+>Been a bit busy recently, both at work and at home, so not got much done recently. Going to try and find some time to plough through some of this stuff. I'm going to try and get the `files` command a bit quicker for simple queries next.
 
 In Progress
 -----------
