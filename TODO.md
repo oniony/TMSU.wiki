@@ -1,22 +1,24 @@
+*Been a bit busy at work and with my elderly parents moving house, so not got much done recently. Going to try and find some time to plough through some of this stuff. I'm going to try and get the `files` command a bit quicker for simple queries next.*
+
 In Progress
 -----------
 
 *This is the task that I am currently working on.*
 
-* Issue #58: Allow slashes in tags/values.
-    - Especially values
+* Issue #23: 'files' is slow
 
 High
 ----
 
 *This is the stuff I hope to work on next.*
 
+* Issue #58: Allow slashes in tags/values.
+    - Especially values
 * Split out API so TMSU can be embedded in other programs
     - I'm thinking, now, that the 'storage' layer is already an API. Perhaps it would be better
       renamed and marketed as such.
     - Reposition database layer
     - Move core and CLI into separate sub-projects
-* Issue #23: 'files' is slow
 * Facility for converting tags to values
     - e.g. '2015' to 'year=2015'
     - perhaps via 'rename' subcommand
