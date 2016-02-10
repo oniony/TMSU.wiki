@@ -1,19 +1,20 @@
->Been a bit busy recently, both at work and at home, so not got much done recently. Going to try and find some time to plough through some of this stuff. I'm going to try and get the `files` command a bit quicker for simple queries next.
-
 In Progress
 -----------
 
 *This is the task that I am currently working on.*
 
-* Issue #23: 'files' is slow
+* Issue #58: Allow slashes in tags/values.
+    - Especially values
 
 High
 ----
 
 *This is the stuff I hope to work on next.*
 
-* Issue #58: Allow slashes in tags/values.
-    - Especially values
+* Issue #23: 'files' is slow
+* Windows support
+    - Evaluate Dokan for Windows support
+    - Ensure 'repair' file move detection works (as it uses / for root)
 * Split out API so TMSU can be embedded in other programs
     - I'm thinking, now, that the 'storage' layer is already an API. Perhaps it would be better
       renamed and marketed as such.
@@ -22,9 +23,6 @@ High
 * Facility for converting tags to values
     - e.g. '2015' to 'year=2015'
     - perhaps via 'rename' subcommand
-* Windows support
-    - Evaluate Dokan for Windows support
-    - Ensure 'repair' file move detection works (as it uses / for root)
 * Fingerprints of directories
     - `repair` is not repairing directories
 * Testing
