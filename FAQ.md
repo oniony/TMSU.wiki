@@ -66,6 +66,8 @@ Is TMSU available for Windows?
 
 It now compiles for Windows but it's a little fiddly to do so. Plus there is no virtual filesystem support just yet.
 
+* [TMSU v0.6.0 binary](https://github.com/oniony/TMSU/releases/download/v0.6.0/tmsu-Win64-0.6.0.zip)
+
 Is a package available for my GNU/Linux distribution's package manager?
 -----------------------------------------------------------------------
 
