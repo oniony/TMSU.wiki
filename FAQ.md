@@ -73,7 +73,7 @@ Is a package available for my GNU/Linux distribution's package manager?
 
 At this time probably not. Help with creating these would be very much appreciated.
 
-* Arch Linux(https://aur.archlinux.org/packages/tmsu/) package is available in the AUR.
+* Arch Linux [package is available](https://aur.archlinux.org/packages/tmsu/) in the AUR.
 
 Is completion available for my shell?
 -------------------------------------
