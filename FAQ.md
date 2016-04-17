@@ -94,10 +94,19 @@ Database
 Where is the database stored?
 -----------------------------
 
-The default database is in `~/.tmsu/default.db`.
+Prior to v0.7.0, TMSU would create a database at `~/.tmsu/default.db` when you first use it.
 
-Can I override the default database?
-------------------------------------
+Since v0.7.0, TMSU does not create a database automatically and one must be initialised with the `init` subcommand. Whenever you run `init`, a database file is created at `.tmsu/db` under the current working directory.
+
+How does TMSU find the database
+-------------------------------
+
+Whenever you run TMSU, it will look for a database at `.tmsu/db` under the current working directory. If none can be found, TMSU will look for `.tmsu/db` in each parent directory in turn, up to and including the root directory.
+
+If a database is not found in the current or a parent directory, TMSU will then look for the default database created by earlier (<v0.7.0) versions of TMSU at `~/.tmsu/default.db`.
+
+Can I specify the database explicitly?
+--------------------------------------
 
 Yes. See [Switching Databases](Switching Databases).
 
@@ -118,8 +127,6 @@ How do I export my data?
 ------------------------
 
 The database is a standard Sqlite3 database. There are several tools available that can read the database and which can export the rows as CSV, SQL, &c.
-
-  * [SQLite Database Browser](http://sqlitebrowser.sourceforge.net/)
 
 To dump to SQL text, you can use the Sqlite3 tooling:
 
