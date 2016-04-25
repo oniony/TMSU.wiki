@@ -65,7 +65,7 @@ When set to `no`, new tags must be created manually using `tmsu tag --create tag
 Automatic Tag Value Creation
 ----------------------------
 
-`autoCreateValues`: whether TMSU will autotmatically create a tag value if a file is tagged with a new tag value.
+`autoCreateValues`: whether TMSU will automatically create a tag value if a file is tagged with a new tag value.
 
 Permitted values:
 
