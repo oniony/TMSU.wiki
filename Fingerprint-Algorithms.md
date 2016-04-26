@@ -57,7 +57,7 @@ To have TMSU recalculate the fingerprints in the database with the new algorithm
 
     tmsu repair --unmodified
 
-Symoblic Link Algorithms
+Symbolic Link Algorithms
 ------------------------
 
 *If you are using a version of TMSU before v0.7 then please see the page history for more details.*
