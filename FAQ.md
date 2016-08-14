@@ -88,6 +88,8 @@ Does TMSU have a GUI?
 
 No. Maybe one day, or else integration with popular file/media browsers could be provided.
 
+(2016-08) There has been some effort integrating TMSU as a [Nautilus extension](https://github.com/talklittle/tmsu-nautilus).
+
 Database
 ========
 
