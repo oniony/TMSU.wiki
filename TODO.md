@@ -3,8 +3,9 @@ In Progress
 
 *This is the task that I am currently working on.*
 
-* Issue #58: Allow slashes in tags/values.
-    - Especially values
+* Issue #66: symbolic link handling
+    - review whether `repair` has been updated to handle symbolic links
+    - review/add integration tests around symbolic links
 
 High
 ----
