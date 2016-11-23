@@ -3,16 +3,13 @@ In Progress
 
 *This is the task that I am currently working on.*
 
-* Issue #66: symbolic link handling
-    - review whether `repair` has been updated to handle symbolic links
-    - review/add integration tests around symbolic links
+* Issue #23: 'files' is slow
 
 High
 ----
 
 *This is the stuff I hope to work on next.*
 
-* Issue #23: 'files' is slow
 * Windows support
     - Evaluate Dokan for Windows support
     - Ensure 'repair' file move detection works (as it uses / for root)
