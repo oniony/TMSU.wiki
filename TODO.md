@@ -3,7 +3,7 @@ In Progress
 
 *This is the task that I am currently working on.*
 
-* Issue #23: 'files' is slow
+* Issue #100: Merging tag=value pairs
 
 High
 ----
@@ -27,6 +27,7 @@ High
     - Improve unit-test coverage, especially on 'files' subcommand
     - Add benchmarks
 * Case insensitive tag matching
+* Issue #23: 'files' is slow
 
 Medium
 ------
@@ -38,6 +39,7 @@ Medium
     - is this really a good idea? A repaired moved file requires an untagged file which, by definition, has no tags
 * Issue #19: wildcards when matching tags, e.g. `tmsu files she*` would show files
   matching 'sheep', 'sherbet' and 'shenanigans'
+    - would have to avoid shell globing
 * Use Markdown instead of homegrown markup
 * Sort values (maybe tags too) numerically where values contain numbers
 * Issue #5: meta-tags (make the values the tags)
