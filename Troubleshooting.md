@@ -1,3 +1,10 @@
+Querying files gives a syntax error about `RECURSIVE`
+-----------------------------------------------------
+
+This suggests the version of Sqlite3 you have installed is older than that required by TMSU.
+
+* Upgrade to Sqlite3 version 3.8.3 or later.
+
 Accessing the virtual filesystem results in 'invalid ELF header' errors
 -----------------------------------------------------------------------
 
