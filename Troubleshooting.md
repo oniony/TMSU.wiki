@@ -5,7 +5,7 @@ This suggests the version of Sqlite3 you have installed is older than that requi
 
 * Upgrade to Sqlite3 version 3.8.3 or later.
 
-Accessing the virtual filesystem results in 'invalid ELF header' errors
+Accessing the virtual filesystem results in `invalid ELF header` errors
 -----------------------------------------------------------------------
 
 This either indicates that you have a corrupt library on your system or that a 32-bit process is trying to load a 64-bit shared library.
@@ -14,7 +14,7 @@ This either indicates that you have a corrupt library on your system or that a 3
 * Check the settings at `/etc/ld.so.config` do not override where the linker looks for shared libraries.
 * Likewise check the contents of the `LD_LIBRARY_PATH` environment variable.
 
-'Parser stack overflow' when querying the files
+`Parser stack overflow` when querying the files
 ------------------------------------------------------------------
 
 This is a Sqlite3 error that indicates that the SQL parser has built up a stack that is over its maximum limit. By default the maximum limit is 100 items which you are unlikely to hit in practice unless you are performing some very complex queries.
