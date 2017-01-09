@@ -36,7 +36,7 @@ Tagging a Directory and its Contents
 
     $ tmsu tag --recursive /tmp temporary-files
 
-Tagging the directory recursively adds every file from that directory to the database, so it can be slow and results in a considerably larger database than tagging the directory entries alone. However that cost is borne only once: subsequent queries do no need to consult the filesystem:
+Tagging the directory recursively adds every file from that directory to the database, so it can be slow and results in a considerably larger database than tagging the directory entries alone. However that cost is borne only once: subsequent queries do not need to consult the filesystem:
 
     $ tmsu files temporary-files
     /tmp
