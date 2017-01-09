@@ -120,7 +120,7 @@ What format is the database?
 
 The database is a SQLite3 database and can be read with the regular SQLite tooling.
 
-    $ sqlite3 ~/.tmsu/default.db
+    $ sqlite3 ~/.tmsu/db
     ...
     sqlite> .schema
     ...
@@ -135,4 +135,4 @@ The database is a standard Sqlite3 database. There are several tools available t
 
 To dump to SQL text, you can use the Sqlite3 tooling:
 
-    $ sqlite3 ~/.tmsu/default.db .dump >dump.sql
+    $ sqlite3 ~/.tmsu/db .dump >dump.sql
