@@ -29,7 +29,7 @@ If you tag just the directory entry TMSU does not fingerprint the files in the d
 * Smaller database
 * No duplicate file detection
 * Slower to list tagged files
-* Files not shown in the virtual filesystem (but still accessible)
+* Files not shown in the virtual filesystem (but are still accessible)
 
 Tagging a Directory and its Contents
 ====================================
