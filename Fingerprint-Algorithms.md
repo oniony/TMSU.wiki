@@ -32,7 +32,7 @@ Several different file algorithms are supported:
 
 SHA1, SHA256 and MD5 are well known cryptographic hash functions, all of which are adequate for uniquely identifying tagged files. MD5 is known to be compromised and SHA1 is theoretically compromised but for tagging purposes this is unlikely to pose a problem.
 
-The dynamic versions of the above algorithms behave differently for files larger than 5MB. Instead of calculating a fingerprint for the whole file's contents, instead they create a fingerprint for three 512kB portions of the file at its beginning, middle and end. This dramatically improves performance on slow filesystems, such as remote filesystems, but at the risk of not detecting all file modifications. This does not normally cause a problem as larger files tend to me music or video files, which are static. If you do happen to modify larger files and would like TMSU to be able to identify them properly as moved then use one of the non-dynamic algorithsm.
+The dynamic versions of the above algorithms behave differently for files larger than 5MB. Instead of calculating a fingerprint for the whole file's contents, instead they create a fingerprint for three 512kB portions of the file at its beginning, middle and end. This dramatically improves performance on slow filesystems, such as remote filesystems, but at the risk of not detecting all file modifications. This does not normally cause a problem as larger files tend to be music or video files, which are rarely if ever modified. If you do happen to modify larger files and would like TMSU to be able to identify them properly as moved then use one of the non-dynamic algorithms.
 
 Which File Algorithm Should I Use?
 ----------------------------------
@@ -42,7 +42,7 @@ Use the following as a guide to which algorithm you should use:
   * If you do not care about being able to repair moved files or detect duplicates then `none` will give the very best performance.
   * For optimum performance whilst maintaining the ability to repair moved files and detect duplicates, choose `dynamic:MD5`.
   * For maximum compatibility with other tooling choose `SHA256`. Although this may perform badly with larger files, especially on a remote filesystem.
-  * `dynamic:SHA256` is the default because this provides acceptable performance, compatibility with other tooling and avoids performance problems with large files or on remote filesystems.
+  * `dynamic:SHA256` is the default because this provides acceptable performance, compatibility with other tooling (except on large files) and avoids performance problems with large files or on remote filesystems.
 
 Changing Algorithm
 ------------------
@@ -62,7 +62,7 @@ Symbolic Link Algorithms
 
 *If you are using a version of TMSU before v0.7 then please see the page history for more details.*
 
-As of TMSU 0.7.0, it is possible to separately configure the algorithm used for symbolic links. Usually there is no benefit of doing so, but for people using Git Annex or other similar tools there are options available to use the target file's name instead of its digest.
+As of TMSU v0.7.0, it is possible to separately configure the algorithm used for symbolic links. Usually there is no benefit of doing so, but for people using Git Annex or other similar tools there are options available to use the target file's name instead of its digest.
 
   * `none`
   * `follow`
