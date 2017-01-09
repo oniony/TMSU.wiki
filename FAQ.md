@@ -38,13 +38,13 @@ The current solution is to periodically use the `repair` command which will dete
 How do I exclude tags when listing files?
 -----------------------------------------
 
-TMSU supports a simple query language consisting of the operators 'and', 'or' and 'not'. To exclude tags, simply prefix them with 'not':
+TMSU supports a simple query language consisting of the operators `and`, `or` and `not`. To exclude tags, simply prefix them with `not`:
 
 For example, pull out your audio books:
 
     $ tmsu files mp3 and not music
 
-The 'and' operator is implied if you omit it:
+The `and` operator is implied if you omit it:
 
     $ tmsu files mp3 not music
 
