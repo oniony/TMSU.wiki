@@ -99,7 +99,7 @@ Where is the database stored?
 
 Prior to v0.7.0, TMSU would create a database at `~/.tmsu/default.db` when you first use it.
 
-Since v0.7.0, TMSU does not create a database automatically and one must be initialised with the `init` subcommand. Whenever you run `init`, a database file is created at `.tmsu/db` under the current working directory.
+Since v0.7.0, TMSU does not create a database automatically and one must be initialised with the `init` subcommand. Whenever you run `init`, a database file is created at `.tmsu/db` under the current working directory and will be used whenever you're at or beneath that path. E.g. if you run `init` in your home directory, then you will get a database at `$HOME/.tmsu/db` and any files you tag in your home directory will go into this database.
 
 How does TMSU find the database
 -------------------------------
