@@ -15,7 +15,7 @@ The easiest way to mount the VFS is with TMSU itself:
     $ mkdir mp
     $ tmsu mount mp
     $ ls mp
-    quries  tags
+    queries  tags
 
 To unmount:
 
