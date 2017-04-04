@@ -2,9 +2,14 @@ General
 =======
 
 What does TMSU stand for?
--------------------------------
+-------------------------
 
 It stands for *Tag My Shit Up*.
+
+What is the sytlistic reasoning for the logo?
+---------------------------------------------
+
+The S is stylised to look like a turd, see above.
 
 How is TMSU pronounced?
 -----------------------
