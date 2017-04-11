@@ -5,7 +5,7 @@ There are several ways to specify the database for TMSU to use:
 3. Command-line option (`--database`)
 4. Default database file (`$HOME/.tmsu/default.db`)
 
-The recommended way is to initialise a local database under a directory using the the `init` subcommand.
+The recommended way is to initialise a local database.
 
 Local Database
 ==============
@@ -18,7 +18,7 @@ TMSU will look for a database named `.tmsu/db` under the current working directo
     /home/.tmsu/db
     /.tmsu/db
 
-This allows you to have a TMSU database for a particular set of files. To set up such a database, use the 'init' subcommand, which will create a new database under the current working directory:
+This allows you to have a TMSU database for a particular set of files. To set up such a database, use the `init` subcommand, which will create a new database under the current working directory:
 
     $ cd /some/path
     $ tmsu init
