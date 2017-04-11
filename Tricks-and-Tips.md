@@ -34,7 +34,7 @@ particular tag or tags, you may want to include untagged files:
 Filesystem Operations
 ===
 
-TMSU does not make any changes to your files in the filesystem (other than to its own dataabase). As such, TMSU does not include any functionality for moving or renaming files. To make these operations easier, TMSU now includes a set of scripts for performing these operations:
+TMSU does not make any changes to your files in the filesystem (other than to its own database). As such, TMSU does not include any functionality for moving or renaming files. To make these operations easier, TMSU now includes a set of scripts for performing these operations:
 
 Delete a file
 ---
