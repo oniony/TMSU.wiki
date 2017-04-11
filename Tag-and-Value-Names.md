@@ -44,7 +44,7 @@ Some characters, such as the comparison operators and space characters, need to 
 
 Working with the comparison operator and space characters can be tricky, as the number of backslashes you need may not be immediately obvious.
 
-### Zsh Examples
+### Zsh Equals Character Examples
 
 To tag a file with tag `a` and value `b`, the following are all equivalent:
 
@@ -58,13 +58,13 @@ To tag a file with tag `a=b`, the following are all equivalent:
     $ tmsu tag somefile 'a\=b'
     $ tmsu tag somefile "a\=b"
 
-To tag a file with `a=b` and value `c`, the following are all equivalent:
+To tag a file with tag `a=b` and value `c`, the following are all equivalent:
 
     $ tmsu tag a\\=b=c
     $ tmsu tag 'a\=b=c'
     $ tmsu tag "a\=b=c"
 
-To tag a file with `a` and value `b=c`, the following are all equivalent:
+To tag a file with tag `a` and value `b=c`, the following are all equivalent:
 
     $ tmsu tag a=b=c
     $ tmsu tag 'a=b=c'
