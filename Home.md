@@ -30,23 +30,23 @@ See also:
 
 * [Frequently Asked Questions](FAQ)
 * [Troubleshooting](Troubleshooting)
-* [Tricks and Tips](Tricks and Tips)
+* [Tricks and Tips](Tricks-and-Tips)
 
 Concepts
 --------
 
-* [Virtual Filesystem](Virtual Filesystem): how to mount and use the virtual filesystem.
-* [Handling Directories](Handling Directories): options for tagging directories and their contents.
+* [Virtual Filesystem](Virtual-Filesystem): how to mount and use the virtual filesystem.
+* [Handling Directories](Handling-Directories): options for tagging directories and their contents.
 * [Repairing the Database](Repairing): repairing the database after files are added, modified, moved and deleted.
-* [Switching Databases](Switching Databases): working with multiple TMSU databases.
-* [Fingerprint Algorithms](Fingerprint Algorithms): changing the fingerprint algorithm.
+* [Switching Databases](Switching-Databases): working with multiple TMSU databases.
+* [Fingerprint Algorithms](Fingerprint-Algorithms): changing the fingerprint algorithm.
 * [Settings](Settings): configuring TMSU's behaviour.
 
 Technical Details
 -----------------
 
-* [Database Schema](Database Schema): the TMSU Sqlite3 database schema.
-* [Tag and Value Names](Tag and Value Names): supported and illegal names.
+* [Database Schema](Database-Schema): the TMSU Sqlite3 database schema.
+* [Tag and Value Names](Tag-and-Value-Names): supported and illegal names.
 
 Development
 ===========
