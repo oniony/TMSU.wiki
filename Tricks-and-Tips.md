@@ -66,23 +66,3 @@ This will delete all but the last file specified, applying the tags from each fi
 To do this manually:
 
     $ tmsu tag --from=path/to/file1 path/to/keep && rm /path/to/file1 && tmsu untag --all /path/to/file1
-
-Repairing
-===
-
-Repair moved files
----
-
-It is possible to repair files that have been already moved on disk. TMSU stores the fingerprint (cryptographic hash) of the tagged files in the database so that it can identify where files have been moved to (providing they have not been altered).
-
-The following move:
-
-    $ mv /path/to/some/file.ext /path/to/new/location/newname.ext
-
-Can be repaired explicitly:
-
-    $ tmsu repair --manual /path/to/some/file.ext /path/to/new/location/newname.ext
-
-Or more generally, specifying a path to search for matching files:
-
-    $ tmsu repair /path/to/new
