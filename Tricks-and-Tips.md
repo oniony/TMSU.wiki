@@ -23,10 +23,6 @@ List untagged files in the current directory
 
     $ tmsu untagged
 
-In earlier versions this can be achieved with the following command:
-
-    $ find . -maxdepth 1 -print0 | xargs -0 -eof tmsu tags | grep ": \$"
-
 Include untagged files in a negative query
 ---
 
