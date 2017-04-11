@@ -7,7 +7,7 @@ database will be wrong compared to what is actually in the file-system.
 File-System Status
 ==================
 
-The [status](status command) can be used to compare the database with what is
+The `status` subcommand can be used to compare the database with what is
 in the file-system. Running it without any arguments will show the status for
 all files in the database:
 
