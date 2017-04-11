@@ -48,6 +48,11 @@ The `and` operator is implied if you omit it:
 
     $ tmsu files mp3 not music
 
+Excluding multiple tags is easiest with parentheses and the `or` operator:
+
+    $ tmsu files mp3 not rock not big-jazz not pop
+    $ tmsu files mp3 not (rock or big-jazz or pop)
+
 Compatibility
 =============
 
