@@ -1,16 +1,11 @@
 There are several ways to specify the database for TMSU to use:
 
-1. Default database file (`$HOME/.tmsu/default.db`)
-2. Local database file (`/some/path/.tmsu/db`)
-3. Environment variable (`TMSU_DB`)
-4. Command-line option (`--database`)
+1. Local database file (`/some/path/.tmsu/db`)
+2. Environment variable (`TMSU_DB`)
+3. Command-line option (`--database`)
+4. Default database file (`$HOME/.tmsu/default.db`)
 
-The default database is perfectly usable for many users. Users with multiple distinct sets of files may prefer to create local databases for each set.
-
-Default Database
-================
-
-By default TMSU uses a database at `$HOME/.tmsu/default.db`. If this database does not exist then it will be created automatically. The default database is only used if none of the other methods are used.
+The recommended way is to initialise a local database under a directory using the the `init` subcommand.
 
 Local Database
 ==============
@@ -58,3 +53,8 @@ To save specifying it each time, you can alias `tmsu`:
     $ tmsu tags --all
     fish
     chips
+
+Default Database
+================
+
+Earlier versions of TMSU would create a database automatically if none could be found. TMSU no longer creates such a database, but for backwards compatibility it will still pick up a database at `$HOME/.tmsu/default.db` if no other can be found.
