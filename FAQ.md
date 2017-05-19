@@ -80,7 +80,7 @@ At this time probably not. Help with creating these would be very much appreciat
 
 * Arch Linux [package is available](https://aur.archlinux.org/packages/tmsu/) in the AUR.
 * Ubuntu [stable](https://launchpad.net/%7Etmsu/+archive/ubuntu/ppa) and [daily](https://launchpad.net/%7Etmsu/+archive/ubuntu/daily) PPAs are available for Ubuntu 16.04.1+.
-* Gentoo [see issue #119](https://github.com/oniony/TMSU/issues/119).
+* Gentoo `emerge sys-fs/tmsu`.
 
 Is completion available for my shell?
 -------------------------------------
