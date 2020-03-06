@@ -33,7 +33,7 @@ Why does TMSU not automatically detect file moves and renames?
 
 To automatically detect files moved, renamed or changed would require a daemon process watching the file system for changes and support from the file system for these events. As some file systems cannot provide these events (e.g. remote file systems), a universal solution cannot be offered. Such a function may be added later for those file systems that do provide the necessary events, but adding support for this to TMSU is not a priority at this time.
 
-The current solution is to run the `repair` command periodically or after changes to the repo. This will update fingerprints for modified files and may print a list of files that are missing due to having been moved/renamed. [Supplying a path to the `repair` command will essentially find missing files by their fingerprint and fix them.](Repairing#moved-files)
+The current solution is to run the `repair` command periodically or after changes to the repo. This will update fingerprints for modified files and may print a list of files that are missing due to having been moved/renamed. [You need to supply a path to the `repair` command to find missing files by their fingerprint and fix them.](Repairing#moved-files)
 
 The limitation of this feature is that files that are both moved/renamed and modified cannot be detected, because they can not be found by their old fingerprint anymore. Running repair between changing and moving/renaming (or vice versa) would avoid this problem.
 
