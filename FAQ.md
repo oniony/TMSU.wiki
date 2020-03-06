@@ -28,12 +28,14 @@ You should also look at:
 Functionality
 =============
 
-Why does TMSU not detect file moves and renames?
+Why does TMSU not automatically detect file moves and renames?
 ------------------------------------------------
 
-To detect file moves/renames would require a daemon process watching the file system for changes and support from the file system for these events. As some file systems cannot provide these events (e.g. remote file systems) a universal solution cannot be offered. Such a function may be added later for those file systems that do provide file move/modification events but adding support for this to TMSU is not a priority at this time.
+To automatically detect files moved, renamed or changed would require a daemon process watching the file system for changes and support from the file system for these events. As some file systems cannot provide these events (e.g. remote file systems), a universal solution cannot be offered. Such a function may be added later for those file systems that do provide the necessary events, but adding support for this to TMSU is not a priority at this time.
 
-The current solution is to periodically use the `repair` command which will detect moved/renamed files and also update fingerprints for modified files. (The limitation of this is that files that are both moved/renamed and modified cannot be detected.)
+The current solution is to run the `repair` command periodically or after changes to the repo. This will always update fingerprints for modified files. In addition, supplying a path to the `repair` command will find missing files in that path using their stored fingerprint.
+
+The limitation of this feature is that files that are both moved/renamed and modified cannot be detected.
 
 How do I exclude tags when listing files?
 -----------------------------------------
