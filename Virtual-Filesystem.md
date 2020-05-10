@@ -41,6 +41,8 @@ For example:
     $ ls
     good  mp3  music  rock  trance
 
+Here, we have tags: `good`, `mp3`, `music`, `rock`, `trance`.
+
 If we drill down into the `mp3` directory we can get symbolic links to our `mp3`
 tagged files and see how our `mp3` files have been further tagged.
 
