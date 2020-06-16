@@ -66,3 +66,18 @@ This will delete all but the last file specified, applying the tags from each fi
 To do this manually:
 
     $ tmsu tag --from=path/to/file1 path/to/keep && rm /path/to/file1 && tmsu untag --all /path/to/file1
+
+External Integration
+===
+
+Note Taking with Markdown
+---
+
+The versatility of TMSU means it isn't very difficult to extract tags from text files (e.g. Markdown) and feed them into TMSU, for example the following could be used to extract `#tags` from markdown files in the current directory and assign tags to them:
+
+```bash
+rg --pcre2 '(?<=\s#)[a-zA-Z]+(?=\s)' -t markdown -o \
+        | sed s+:+\ + | sed s/^/tmsu\ tag\ / | bash
+```
+
+Other users have also implemented strategies for extracting *YAML* tags see for example [this repository](https://github.com/RyanGreenup/Note-Taking-Tools/blob/master/tags-to-TMSU/Import-Tags-to-TMSU.md)
