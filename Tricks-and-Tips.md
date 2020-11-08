@@ -31,6 +31,11 @@ particular tag or tags, you may want to include untagged files:
 
     $ tmsu files --path /animals not hairy && tmsu untagged /animals
 
+Summarize tags by count
+---
+
+    $ for tag in $(tmsu tags); do echo ${tag}: $(tmsu files ${tag} -c); done | sort -t: -k 2 -n -r | column
+
 Filesystem Operations
 ===
 
