@@ -24,6 +24,7 @@ You should also look at:
   * [Tagsistant](http://tagsistant.net/)
   * [TagFS](https://code.google.com/p/tagfilesystem/)
   * [Dantalian](http://dantalian.readthedocs.org/)
+  * [Supertag](https://github.com/amoffat/supertag)
 
 Functionality
 =============
