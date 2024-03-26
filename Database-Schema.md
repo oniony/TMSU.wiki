@@ -97,5 +97,6 @@ Name    |Type  |Primary Key|Comment|
 major   |number|✓          |       |
 minor   |number|✓          |       |
 patch   |number|✓          |       |
+revision|number|✓          |       |
 
 *Since v0.5.0*
