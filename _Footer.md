@@ -1,1 +1,1 @@
-© 2011–2017 Paul Ruane
+© 2011–2025 Paul Ruane
